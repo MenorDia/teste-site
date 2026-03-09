@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canal Ao Vivo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="player-card">
+        <header>
+          <h1>Canal do Streamer</h1>
+          <p>Ao vivo agora</p>
+        </header>
+
+        <div class="player-wrapper">
+          <video id="live-video" controls autoplay muted playsinline></video>
+        </div>
+      </section>
+
+      <aside class="chat-card">
+        <h2>Chat em tempo real</h2>
+        <p class="hint">Chat hospedado no tlk.io (compatível com GitHub Pages).</p>
+        <iframe id="chat-frame" title="Chat ao vivo" class="chat-frame"></iframe>
+      </aside>
+    </main>
+
+    <dialog id="nick-dialog">
+      <form id="nick-form" method="dialog" class="nick-form">
+        <h3>Escolha seu nick</h3>
+        <input id="nick-input" type="text" maxlength="24" placeholder="Seu nick" required />
+        <button type="submit">Entrar no chat</button>
+      </form>
+    </dialog>
+
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
